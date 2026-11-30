@@ -128,6 +128,7 @@ var _clicked = (_press && _hover != -1);
 if (sel == 0) {
     // Volume is adjusted with left/right or the slider.
 } else if (_confirm || _clicked) {
+	audio_play_sound(snd_menu_click, 1, false);
     switch (sel) {
         case 1: toggle_fullscreen(); break;
         case 2: global.settings.show_fps = !global.settings.show_fps; break;

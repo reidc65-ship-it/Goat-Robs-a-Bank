@@ -87,6 +87,7 @@ save_settings = function() {
 };
 
 open_menu = function() {
+	audio_play_sound(snd_menu_open, 1, false);
     is_open       = true;
     sel           = 0;
     dragging_vol  = false;

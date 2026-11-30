@@ -1,0 +1,1 @@
+current_music = -1;

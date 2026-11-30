@@ -74,6 +74,10 @@ var _confirm = keyboard_check_pressed(vk_enter)
             || keyboard_check_pressed(vk_space)
             || (_clicked != -1);
 var _back = keyboard_check_pressed(vk_escape);
+// Menu selection sound
+if (_confirm || _back) {
+    audio_play_sound(snd_menu_click, 1, false);
+}
 
 // --- Each screen's actions --------------------------------------------
 switch (menu_screen) {

@@ -27,6 +27,7 @@ if (keyboard_check_pressed(vk_right) || keyboard_check_pressed(ord("D"))) {
 
 // Confirm purchase
 if (keyboard_check_pressed(vk_enter) || keyboard_check_pressed(vk_space)) {
+	audio_play_sound(snd_menu_click, 1, false);
     try_buy();
 }
 

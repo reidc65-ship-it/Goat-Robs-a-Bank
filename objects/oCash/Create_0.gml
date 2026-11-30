@@ -14,6 +14,8 @@ collected = false;
 collect = function() {
     if (collected) return;
     collected = true;
+	
+	audio_play_sound(snd_money_pickup, 1, false);
 
     if (instance_exists(oHeist)) {
         var _heist = instance_find(oHeist, 0);
